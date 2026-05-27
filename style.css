@@ -1,0 +1,140 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: black; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.5s ease;
+}
+
+#bgVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.container {
+    background: linear-gradient(145deg, #ffffff, #d4d4d4); 
+    border-radius: 15px;
+    box-shadow: 20px 20px 60px #c2c2c2, -20px -20px 60px #ffffff; 
+    padding: 30px;
+    text-align: center;
+    width: 300px; 
+}
+
+h1 {
+    color: #0A2472; 
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+h1::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 5px;
+    background: #0A2472; 
+    margin: 10px auto;
+    border-radius: 5px; 
+}
+
+input {
+    padding: 10px;
+    margin-top: 10px;
+    width: 80%;
+    border: 2px solid #0A2472; 
+    border-radius: 5px;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #0A2472; 
+    color: white;
+    font-size: 1em;
+    margin: 10px 5px; 
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #E72660; 
+}
+
+#message {
+    margin-top: 30px;
+    font-size: 1.2em;
+    color: #E72660; 
+}
+
+#attempts {
+    margin-top: 15px;
+    font-size: 1.1em;
+    color: #0A2472; 
+    font-weight: bold;
+}
+
+#lives {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+#timer {
+    font-weight: bold;
+    color: #333;
+}
+
+#clue {
+    margin-top: 10px;
+    color: red;
+    font-weight: bold;
+}
+
+#difficulty {
+    margin-top: 10px;
+    padding: 5px;
+}
+
+#hearts {
+    margin: 10px 0;
+}
+
+.heart {
+    font-size: 24px;
+    margin: 0 3px;
+    display: inline-block;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.lost {
+    opacity: 0.3;
+    transform: scale(0.7);
+}
+
+@keyframes shake {
+    0% { transform: translate(0, 0); }
+    25% { transform: translate(-6px, 4px); }
+    50% { transform: translate(6px, -4px); }
+    75% { transform: translate(-6px, -4px); }
+    100% { transform: translate(0, 0); }
+}
+
+.game-over {
+    animation: shake 0.5s ease;
+    background-color: #ffcccc !important;
+}
+
+.game-over-text {
+    color: red;
+    font-weight: bold;
+}

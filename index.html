@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--https://www.w3schools.com/tags/tag_video.asp?-->
+<video autoplay muted loop id="bgVideo">
+    <source src="number1.mp4" type="video/mp4">
+</video>
+
+<div class="container">
+    <h1>Number Guessing Game</h1>
+
+    <label for="difficulty">Select Difficulty:</label>
+    <select id="difficulty">
+        <option value="easy">Easy (1–50)</option>
+        <option value="medium" selected>Medium (1–100)</option>
+        <option value="hard">Hard (1–200)</option>
+    </select>
+
+    <p id="message">Press Start to begin!</p>
+
+    <!-- Hearts -->
+    <div id="hearts"></div>  
+
+    <p id="timer">Time: 2:00</p>
+
+    <!-- Start -->
+    <button id="startGame">Start Game</button>
+
+    <input type="number" id="guessInput" placeholder="Enter your guess" disabled>
+    <button id="submitGuess" disabled>Submit Guess</button>
+    <button id="restartGame">Restart Game</button>
+
+    <p id="attempts">Attempts: 0</p>
+
+    <p id="clue" style="display:none;">Hint: Try a lower range!</p>
+
+    <h3>Leaderboard</h3>
+    <ul id="leaderboard"></ul>
+</div>
+
+<!-- External confetti animation -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
